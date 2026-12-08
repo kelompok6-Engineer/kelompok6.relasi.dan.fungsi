@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#132a44">
+    <title>Relasi dan Fungsi – Kelompok 6</title>
+    <link rel="stylesheet" href="gaya.css">
+    <script defer src="video.js">
+    </script>
+    <script defer src="data.js">
+    </script>
+    <script defer src="aplikasi.js">
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#utama">Langsung ke isi</a>
+    <aside id="sidebar">
+      <a class="brand" href="#beranda">
+        <span class="logo">❖</span>
+        <span>Ruang Diskrit<small>Matematika Diskrit</small>
+      </span>
+    </a>
+    <nav aria-label="Navigasi pembelajaran">
+      <a href="#beranda" class="active" aria-current="page">
+        <svg aria-hidden="true" class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+          <path d="m3 10 9-7 9 7v10h-6v-6H9v6H3z"/>
+        </svg>Beranda</a>
+        <a href="#materi">
+          <svg aria-hidden="true" class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 4q5-2 9 2 4-4 9-2v15q-5-2-9 1-4-3-9-1z M12 6v14"/>
+          </svg>Materi Pembelajaran</a>
+          <a href="#contoh">
+            <svg aria-hidden="true" class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 3h9l4 4v14H6z M14 3v5h5 M9 12h7 M9 16h6"/>
+            </svg>Contoh Soal</a>
+            <a href="#video">
+              <svg aria-hidden="true" class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 5h18v14H3z M10 8l6 4-6 4z"/>
+              </svg>Video Pembelajaran</a>
+              <a href="#simulasi">
+                <svg aria-hidden="true" class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 6h3v3H5z M16 4h3v3h-3z M16 16h3v3h-3z M8 7l8-2 M8 8l8 9"/>
+                </svg>Simulasi Interaktif</a>
+                <a href="#kuis">
+                  <svg aria-hidden="true" class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 4h12v17H6z M9 3h6v3H9z M8 12l2 2 5-5"/>
+                  </svg>Kuis Interaktif</a>
+                  <a href="#kelompok">
+                    <svg aria-hidden="true" class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M10 7a3 3 0 1 1-6 0 3 3 0 0 1 6 0 M2 19v-2q5-8 11 0v2 M15 4q7 2 2 7 M16 14q5 0 6 5"/>
+                    </svg>Tentang Kelompok</a>
+                  </nav>
+                  <div class="sidefoot">
+                    <b>Kelompok 6</b>
+                    <small>Proyek Matematika Diskrit</small>
+                  </div>
+                </aside>
+                <div class="shell">
+                  <header>
+                    <button id="menu" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+                    <span id="crumb">Beranda</span>
+                    <span class="group">
+                      <i>
+                      </i> Kelompok 6</span>
+                    </header>
+                    <main id="utama" tabindex="-1">
+                      <!-- BERANDA: ubah judul, deskripsi, kartu materi, dan tujuan belajar di sini. -->
+                      <section class="hero">
+                        <div>
+                          <span class="eyebrow">Matematika Diskrit</span>
+                          <h1>Relasi dan <em>Fungsi</em>
+                        </h1>
+                        <p>Pelajari cara dua himpunan saling berhubungan, dari pasangan berurutan hingga fungsi bijektif.</p>
+                        <div class="actions">
+                          <a class="btn primary" href="#materi/1">
+                            <svg aria-hidden="true" class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                              <path d="M3 4q5-2 9 2 4-4 9-2v15q-5-2-9 1-4-3-9-1z M12 6v14"/>
+                            </svg>Mulai Belajar</a>
+                            <a class="btn ghost" href="#kuis">
+                              <svg aria-hidden="true" class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M6 4h12v17H6z M9 3h6v3H9z M8 12l2 2 5-5"/>
+                              </svg>Kerjakan Kuis</a>
+                            </div>
+                          </div>
+                          <svg role="img" aria-label="Diagram panah, A ke B. 1 ke 2, 2 ke 4, 3 ke 6." class="diagram" viewBox="0 0 340 225">
+                            <defs>
+                              <marker id="m1" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+                                <path d="M0 0L8 4 0 8z" fill="#ffe0ad"/>
+                              </marker>
+                            </defs>
+                            <g text-anchor="middle" font-family="Georgia,serif" fill="#1a344a">
+                              <ellipse cx="69" cy="117" rx="44" ry="82" fill="#ffcf9d" stroke="#ffcf9d" stroke-width="2"/>
+                              <ellipse cx="271" cy="117" rx="44" ry="82" fill="#aed9de" stroke="#aed9de" stroke-width="2"/>
+                              <g font-size="19" font-style="italic" fill="#f4f8fa">
+                                <text x="69" y="24">A</text>
+                                <text x="271" y="24">B</text>
+                                <text x="170" y="54" fill="#ffcf9d">y = 2x</text>
+                              </g>
+                              <path d="M84 65 Q171 55 254 65" stroke="#ffe0ad" stroke-width="2" fill="none" marker-end="url(#m1)"/>
+                              <path d="M84 116 Q171 106 254 116" stroke="#ffe0ad" stroke-width="2" fill="none" marker-end="url(#m1)"/>
+                              <path d="M84 167 Q171 157 254 167" stroke="#ffe0ad" stroke-width="2" fill="none" marker-end="url(#m1)"/>
+                              <circle cx="69" cy="65" r="12.5" fill="#fffc"/>
+                              <text x="69" y="70" font-size="16">1</text>
+                              <circle cx="69" cy="116" r="12.5" fill="#fffc"/>
+                              <text x="69" y="121" font-size="16">2</text>
+                              <circle cx="69" cy="167" r="12.5" fill="#fffc"/>
+                              <text x="69" y="172" font-size="16">3</text>
+                              <circle cx="271" cy="65" r="12.5" fill="#fffc"/>
+                              <text x="271" y="70" font-size="16">2</text>
+                              <circle cx="271" cy="116" r="12.5" fill="#fffc"/>
+                              <text x="271" y="121" font-size="16">4</text>
+                              <circle cx="271" cy="167" r="12.5" fill="#fffc"/>
+                              <text x="271" y="172" font-size="16">6</text>
+                              <text x="170" y="218" font-size="13" fill="#c6d9e6" font-family="sans-serif">R = {(1, 2), (2, 4), (3, 6)}</text>
+                            </g>
+                          </svg>
+                        </section>
+                        <section>
+                          <div class="heading">
+                            <div>
+                              <span class="eyebrow line">Jalur belajar</span>
+                              <h2>Materi Pembelajaran</h2>
+                            </div>
+                            <small>4 materi</small>
+                          </div>
+                          <div class="cards">
+                            <a class="card" href="#materi/1">
+                              <div class="thumb" style="--tint:#e0ebf3">
+                                <svg viewBox="0 0 200 80" aria-hidden="true">
+                                  <g stroke="#426888" fill="none" stroke-width="2">
+                                    <ellipse cx="66" cy="40" rx="22" ry="31"/>
+                                    <ellipse cx="131" cy="40" rx="22" ry="31"/>
+                                    <path d="M67 27l60 0m-5-4 6 4-6 4 M67 44l60 10m-6-5 6 5-7 2"/>
+                                  </g>
+                                  <g fill="#426888">
+                                    <circle cx="64" cy="27" r="4"/>
+                                    <circle cx="64" cy="44" r="4"/>
+                                    <circle cx="132" cy="27" r="4"/>
+                                    <circle cx="132" cy="55" r="4"/>
+                                  </g>
+                                </svg>
+                              </div>
+                              <div class="ct">
+                                <small>Materi 01</small>
+                                <h3>Relasi</h3>
+                                <p>Kenali hubungan antara anggota dua himpunan.</p>
+                                <span class="read">Baca materi</span>
+                              </div>
+                            </a>
+                            <a class="card" href="#materi/2">
+                              <div class="thumb" style="--tint:#f2e4d7">
+                                <svg viewBox="0 0 200 80" aria-hidden="true">
+                                  <path d="M54 9v55h95 M58 50h76 M58 35h76 M58 20h76 M78 12v49 M100 12v49 M122 12v49" fill="none" stroke="#a67a5d" stroke-width="1"/>
+                                  <path d="M78 50l22-15 22-15" fill="none" stroke="#915f44" stroke-dasharray="4 3"/>
+                                  <g fill="#966248">
+                                    <circle cx="78" cy="50" r="4"/>
+                                    <circle cx="100" cy="35" r="4"/>
+                                    <circle cx="122" cy="20" r="4"/>
+                                  </g>
+                                </svg>
+                              </div>
+                              <div class="ct">
+                                <small>Materi 02</small>
+                                <h3>Representasi Relasi</h3>
+                                <p>Baca satu relasi dalam tiga bentuk penyajian.</p>
+                                <span class="read">Baca materi</span>
+                              </div>
+                            </a>
+                            <a class="card" href="#materi/3">
+                              <div class="thumb" style="--tint:#ddece6">
+                                <svg viewBox="0 0 200 80" aria-hidden="true">
+                                  <text x="100" y="54" font-family="Georgia" font-style="italic" font-size="49" fill="#3c6b5b" text-anchor="middle">ƒ(x)</text>
+                                </svg>
+                              </div>
+                              <div class="ct">
+                                <small>Materi 03</small>
+                                <h3>Fungsi</h3>
+                                <p>Telusuri domain, kodomain, dan daerah hasil.</p>
+                                <span class="read">Baca materi</span>
+                              </div>
+                            </a>
+                            <a class="card" href="#materi/4">
+                              <div class="thumb" style="--tint:#e9e4f3">
+                                <svg viewBox="0 0 200 80" aria-hidden="true">
+                                  <g fill="none" stroke="#765e96" stroke-width="2">
+                                    <path d="M66 20l65 40 M66 40h65 M66 60l65-40"/>
+                                    <circle cx="62" cy="20" r="5" fill="#eee9f4"/>
+                                    <circle cx="136" cy="20" r="5" fill="#eee9f4"/>
+                                    <circle cx="62" cy="40" r="5" fill="#eee9f4"/>
+                                    <circle cx="136" cy="40" r="5" fill="#eee9f4"/>
+                                    <circle cx="62" cy="60" r="5" fill="#eee9f4"/>
+                                    <circle cx="136" cy="60" r="5" fill="#eee9f4"/>
+                                  </g>
+                                </svg>
+                              </div>
+                              <div class="ct">
+                                <small>Materi 04</small>
+                                <h3>Jenis-Jenis Fungsi</h3>
+                                <p>Bedakan pemetaan injektif, surjektif, dan bijektif.</p>
+                                <span class="read">Baca materi</span>
+                              </div>
+                            </a>
+                          </div>
+                        </section>
+                        <section class="objective">
+                          <svg aria-hidden="true" class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 12a9 9 0 1 1-9-9 M17 12a5 5 0 1 1-5-5 M12 12l8-8 M17 4h3v3"/>
+                          </svg>
+                          <div>
+                            <h3>Tujuan pembelajaran</h3>
+                            <p>Setelah belajar, kamu dapat menyajikan relasi dalam tiga bentuk, memeriksa syarat fungsi, menentukan daerah hasil, dan membedakan tiga jenis fungsi.</p>
+                          </div>
+                        </section>
+                      </main>
+                      <footer>Ruang Diskrit <span>Matematika Diskrit · Kelompok 6</span>
+                    </footer>
+                  </div>
+                </body>
+              </html>
